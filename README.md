@@ -9,4 +9,4 @@ Vol-scaled true-anchor washout sniper for the 24h BTC race: arms only on a real 
 
 ## Grade
 
-- Grade-local: pending.
+- Grade-local rev1: +$6,493062, 4 trades, win rate 100%, max DD 0,63%, 0 rejected, fee $0,528304 (2x fees +$5,962088). Guardrails met. action_log 6517cc41ad0d9f3dcc4a7952c7c1fcaa892c085e6c574a612451a2dcbdef2ea4. Commit fba8a22aff2f2aab18ed7d9feda4504483dbbe1b.
